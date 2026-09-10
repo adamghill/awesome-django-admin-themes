@@ -6,6 +6,14 @@ There are a few other `awesome-django-admin` repos, but many are lacking screens
 
 Let me know if I missed any other current packages by opening a PR! 🎉
 
+## Vanta Admin
+
+[🏠](https://vanta-admin.org/) | [🛠️](https://github.com/oli-dev0/vanta-admin-theme) | [🪄](https://demo.vanta-admin.org/) (demo)
+
+Vanta Admin gives Django's built-in admin a cleaner layout, clearer navigation, responsive pages, and a choice of light or dark appearance. It is built with Django templates, HTML, CSS, and vanilla JavaScript, with no additional frontend frameworks, and is very easy to install.
+
+![Vanta Admin screenshot](https://vanta-admin.org/static/vanta_site/img/main-home-dark.png)
+
 ## Django Daisy
 
 [📖](https://hypy13.github.io/django-daisy-docs/) | [🛠️](https://github.com/hypy13/django-daisy/) | [🪄](https://hypy13-django-daisy.hf.space/en/admin/) (demo/demo)
